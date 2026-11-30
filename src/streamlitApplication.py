@@ -1,6 +1,6 @@
 
 """Group Phi - Food Review Sentiment Analysis
-CSE 3521 - Milestone 3 Streamlit Application
+CSE 3521 - Milestone 4 Streamlit Application
 """
 
 import joblib
@@ -183,7 +183,7 @@ def main():
     )
 
     st.caption(
-        "Group Phi | CSE 3521 | Milestone 3"
+        "Group Phi | CSE 3521 | Milestone 4"
     )
 
     st.divider()
