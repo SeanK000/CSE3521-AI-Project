@@ -299,7 +299,7 @@ def main():
 
         display_results(
             predictions,
-            primary_model=m3_artifacts.get("primary_model", "Linear SVM"),
+            primary_model="Linear SVM",
         )
 
     except Exception as error:
