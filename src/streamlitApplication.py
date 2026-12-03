@@ -11,7 +11,6 @@ from pipeline import ARTIFACTS, ROOT, clean
 
 M3_ARTIFACTS = ROOT / "models" / "m3_models.joblib"
 
-# M2 baselines retain their original fitted vectorizers.
 MODEL_FEATURES = {
     "Majority class": "bow",
     "Multinomial NB": "bow",
@@ -42,16 +41,13 @@ def get_predictions(artifacts, document, m3_artifacts=None, review_frame=None):
 
     models = artifacts.get("models", {})
 
-    # Reuse feature matrices for models sharing
-    # the same vectorizer.
     feature_cache = {}
 
     for model_name, model in models.items():
 
         feature_type = MODEL_FEATURES.get(model_name)
 
-        # Unknown models need a matching feature
-        # configuration before they can be used.
+        
         if feature_type is None:
             continue
 
